@@ -438,8 +438,8 @@ function About() {
               <img
                 src="/images/texture.jpg"
                 alt="Soft and absorbent 2-ply tissue paper texture"
-                width={480}
-                height={600}
+                width={1920}
+                height={1280}
                 loading="lazy"
                 decoding="async"
                 className="w-full h-full object-cover hover:scale-105 transition duration-[1.5s]"
@@ -592,7 +592,7 @@ function Lifestyle() {
           src="/images/lifestyle.jpg"
           alt="Orneco facial tissue box in a modern home living room"
           width={1920}
-          height={800}
+          height={1280}
           loading="lazy"
           decoding="async"
           className="absolute inset-0 w-full h-full object-cover"
