@@ -245,14 +245,14 @@ function Hero({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => void })
               onClick={() => onSelectProduct("wipes")}
               className="group absolute -right-2 sm:-right-4 top-8 bg-cream/95 backdrop-blur rounded-3xl p-3 pr-5 shadow-xl border border-sand flex items-center gap-3.5 hover:-translate-y-1 transition"
             >
-              <div className="w-14 h-16 rounded-2xl overflow-hidden bg-sand shrink-0">
+              <div className="w-20 h-14 rounded-2xl overflow-hidden bg-sand shrink-0">
                 <picture>
                   <source srcSet="/images/baby-wipes.webp" type="image/webp" />
                   <img
                     src="/images/baby-wipes.jpg"
                     alt="Orneco Baby Wipes 72 Wipes Pack"
-                    width={575}
-                    height={650}
+                    width={1024}
+                    height={764}
                     className="w-full h-full object-cover group-hover:scale-105 transition"
                   />
                 </picture>
@@ -374,8 +374,8 @@ function Products({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => voi
                     <img
                       src="/images/baby-wipes.jpg"
                       alt="Orneco Baby Wipes 72 Wipes Pack with 99% Pure Water and Flip-Top Lid"
-                      width={575}
-                      height={650}
+                      width={1024}
+                      height={764}
                       loading="lazy"
                       decoding="async"
                       className="w-full h-full object-cover group-hover:scale-105 transition duration-700"
