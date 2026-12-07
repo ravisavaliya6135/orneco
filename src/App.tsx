@@ -251,8 +251,8 @@ function Hero({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => void })
                   <img
                     src="/images/baby-wipes.jpg"
                     alt="Orneco Baby Wipes 72 Wipes Pack"
-                    width={576}
-                    height={790}
+                    width={575}
+                    height={650}
                     className="w-full h-full object-cover group-hover:scale-105 transition"
                   />
                 </picture>
@@ -374,8 +374,8 @@ function Products({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => voi
                     <img
                       src="/images/baby-wipes.jpg"
                       alt="Orneco Baby Wipes 72 Wipes Pack with 99% Pure Water and Flip-Top Lid"
-                      width={576}
-                      height={790}
+                      width={575}
+                      height={650}
                       loading="lazy"
                       decoding="async"
                       className="w-full h-full object-cover group-hover:scale-105 transition duration-700"
