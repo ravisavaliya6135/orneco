@@ -15,7 +15,15 @@ async function prerender() {
   });
 
   console.log("⚡ Rendering App to static HTML string...");
-  const ssrPath = path.resolve(__dirname, "dist-ssr/App.js");
+  const ssrDir = path.resolve(__dirname, "dist-ssr");
+  const entryFile = fs
+    .readdirSync(ssrDir)
+    .find((file) => /^App.*\.js$/.test(file));
+  if (!entryFile) {
+    throw new Error("Could not find compiled App SSR bundle in dist-ssr/");
+  }
+
+  const ssrPath = path.join(ssrDir, entryFile);
   const AppMod = await import(`file://${ssrPath.replace(/\\/g, "/")}?t=${Date.now()}`);
   const App = AppMod.default;
 
@@ -38,7 +46,7 @@ async function prerender() {
   console.log(`✅ Injected ${appHtml.length} bytes of prerendered HTML into dist/index.html`);
 
   // Clean up dist-ssr
-  fs.rmSync(path.resolve(__dirname, "dist-ssr"), {
+  fs.rmSync(ssrDir, {
     recursive: true,
     force: true,
   });
@@ -48,4 +56,3 @@ prerender().catch((err) => {
   console.error("Prerender error:", err);
   process.exit(1);
 });
-
