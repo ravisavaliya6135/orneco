@@ -1,10 +1,10 @@
 {
-  "name": "Orneco – Premium Facial Tissues",
+  "name": "Orneco – Facial Tissues & Baby Wipes",
   "short_name": "Orneco",
-  "description": "Premium 2-ply facial tissues. Ultra-soft, highly absorbent 100 pulls (200 sheets) crafted for all skin types. Thoughtfully Made in Bharat.",
+  "description": "Premium 2-ply facial tissues (100 pulls) and 99% pure water baby wipes (72 wipes), dermatologically tested and thoughtfully Made in Bharat.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#fbfaf3",
+  "background_color": "#fdfaf0",
   "theme_color": "#4d3780",
   "icons": [
     {
@@ -20,4 +20,3 @@
     }
   ]
 }
-

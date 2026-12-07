@@ -1,22 +1,28 @@
 @import "tailwindcss";
 
 @theme {
-  --color-teal: #46877a;
-  --color-teal-dark: #2f6358;
-  --color-teal-deep: #1f4740;
-  --color-cream: #fbfaf3;
-  --color-sand: #efe9d8;
+  --color-brand: #634994;
+  --color-brand-dark: #4d3780;
+  --color-brand-deep: #251942;
+  --color-lavender: #d6c5eb;
+  --color-cream: #fdfaf0;
+  --color-sand: #f4eac8;
   --font-serif: "DM Serif Display", Georgia, serif;
   --font-sans: "Poppins", system-ui, sans-serif;
 }
 
-html { scroll-behavior: smooth; }
-body { @apply bg-cream text-teal-deep font-sans antialiased; }
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-brand-deep font-sans antialiased;
+}
 
 .reveal {
   opacity: 1;
   transform: none;
-  transition: opacity 0.8s cubic-bezier(.2,.7,.2,1), transform 0.8s cubic-bezier(.2,.7,.2,1);
+  transition: opacity 0.8s cubic-bezier(.2, .7, .2, 1), transform 0.8s cubic-bezier(.2, .7, .2, 1);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -24,6 +30,7 @@ body { @apply bg-cream text-teal-deep font-sans antialiased; }
     opacity: 0;
     transform: translateY(28px);
   }
+
   .reveal.in,
   #top .reveal {
     opacity: 1;
@@ -31,11 +38,42 @@ body { @apply bg-cream text-teal-deep font-sans antialiased; }
   }
 }
 
-@keyframes float { 0%,100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-18px) rotate(1deg); } }
-.animate-float { animation: float 7s ease-in-out infinite; }
+@keyframes float {
 
-@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-.animate-marquee { animation: marquee 30s linear infinite; }
+  0%,
+  100% {
+    transform: translateY(0) rotate(-1deg);
+  }
 
-@keyframes spin-slow { to { transform: rotate(360deg); } }
-.animate-spin-slow { animation: spin-slow 20s linear infinite; }
+  50% {
+    transform: translateY(-18px) rotate(1deg);
+  }
+}
+
+.animate-float {
+  animation: float 7s ease-in-out infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
