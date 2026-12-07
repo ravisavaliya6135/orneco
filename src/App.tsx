@@ -222,10 +222,10 @@ function Hero({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => void })
                 <img
                   src="/images/hero-box.jpg"
                   alt="Orneco 2-Ply Facial Tissues 100 Pulls Box"
-                  width={600}
-                  height={600}
+                  width={1024}
+                  height={765}
                   fetchPriority="high"
-                  className="w-full h-full object-cover scale-110"
+                  className="w-full h-full object-cover"
                 />
               </picture>
             </div>
@@ -323,8 +323,8 @@ function Products({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => voi
                     <img
                       src="/images/hero-box.jpg"
                       alt="Orneco 2-Ply Facial Tissues 100 Pulls Box"
-                      width={600}
-                      height={600}
+                      width={1024}
+                      height={765}
                       loading="lazy"
                       decoding="async"
                       className="w-full h-full object-cover group-hover:scale-105 transition duration-700"
