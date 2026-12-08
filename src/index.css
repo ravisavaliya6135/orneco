@@ -13,10 +13,11 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
-  @apply bg-cream text-brand-deep font-sans antialiased;
+  @apply bg-cream text-brand-deep font-sans antialiased overflow-x-hidden;
 }
 
 .reveal {
