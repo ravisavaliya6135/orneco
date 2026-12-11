@@ -17,14 +17,14 @@ function getWhatsAppUrl(message: string) {
 
 const WHATSAPP_OPTIONS = [
   {
-    title: "Baby Wipes (72 Wipes)",
+    title: "Baby Wipes",
     subtitle: "99% Pure Water • Retail & Bulk",
-    message: "Hi Orneco, I would like to enquire about Orneco Baby Wipes (72 Wipes).",
+    message: "Hi Orneco, I would like to enquire about Orneco Baby Wipes.",
   },
   {
-    title: "Facial Tissues (100 Pulls)",
+    title: "Facial Tissues",
     subtitle: "2-Ply Pure & Soft • Box Enquiry",
-    message: "Hi Orneco, I would like to enquire about Orneco 2-Ply Facial Tissues (100 Pulls).",
+    message: "Hi Orneco, I would like to enquire about Orneco 2-Ply Facial Tissues.",
   },
   {
     title: "Wholesale & Distribution",
@@ -46,7 +46,7 @@ function Wordmark({ light = false, className = "h-8" }: { light?: boolean; class
     <span className={`inline-flex items-center gap-1.5 ${light ? "text-cream" : "text-brand-dark"} ${className}`}>
       <svg
         viewBox="0 0 422 48"
-        className="h-8 w-auto"
+        className="h-7 sm:h-8 w-auto"
         fill="currentColor"
         fillRule="evenodd"
         aria-label="Orneco"
@@ -203,67 +203,67 @@ function Nav() {
 /* ---------- Hero ---------- */
 function Hero({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => void }) {
   return (
-    <section id="top" className="relative min-h-[calc(100vh-2rem)] lg:min-h-screen overflow-hidden pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20 flex items-center bg-gradient-to-b from-sand/45 via-cream to-cream">
+    <section id="top" className="relative lg:min-h-screen overflow-hidden pt-20 pb-10 sm:pt-28 sm:pb-20 lg:pt-32 flex items-center bg-gradient-to-b from-sand/45 via-cream to-cream">
       {/* giant brand O */}
-      <Logo className="absolute -left-32 sm:-left-40 -top-20 w-[420px] sm:w-[640px] h-[420px] sm:h-[640px] opacity-[0.06] text-brand-dark pointer-events-none" />
+      <Logo className="absolute -left-24 sm:-left-40 -top-16 sm:-top-20 w-[300px] sm:w-[640px] h-[300px] sm:h-[640px] opacity-[0.06] text-brand-dark pointer-events-none" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-10 lg:gap-14 items-center w-full">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-7 sm:gap-10 lg:gap-14 items-center w-full">
         <div>
           <Reveal>
-            <span className="inline-flex items-center gap-2 rounded-full border border-brand/25 bg-sand/70 px-3.5 sm:px-4 py-1.5 text-[11px] sm:text-xs tracking-[0.2em] sm:tracking-[0.25em] text-brand-dark uppercase font-medium">
+            <span className="inline-flex items-center gap-2 rounded-full border border-brand/25 bg-sand/70 px-3 sm:px-4 py-1 sm:py-1.5 text-[10px] sm:text-xs tracking-[0.18em] sm:tracking-[0.25em] text-brand-dark uppercase font-medium">
               <span className="w-1.5 h-1.5 rounded-full bg-brand-dark" /> Made in Bharat
             </span>
           </Reveal>
           <Reveal delay={120}>
-            <h1 className="font-serif text-[2.65rem] sm:text-6xl lg:text-7xl xl:text-[5.25rem] leading-[0.95] mt-5 sm:mt-6 text-brand-dark">
-              <span className="block text-xl sm:text-3xl xl:text-4xl font-sans font-light text-brand-deep tracking-wider uppercase mb-2 sm:mb-3">Orneco</span>
+            <h1 className="font-serif text-[2.2rem] sm:text-6xl lg:text-7xl xl:text-[5.25rem] leading-[0.95] mt-3.5 sm:mt-6 text-brand-dark">
+              <span className="block text-base sm:text-3xl xl:text-4xl font-sans font-light text-brand-deep tracking-wider uppercase mb-1.5 sm:mb-3">Orneco</span>
               Facial Tissues<br />
               <span className="italic text-brand">&amp; Baby Wipes</span>
             </h1>
           </Reveal>
           <Reveal delay={220}>
-            <div className="flex items-center gap-3 sm:gap-4 mt-5 sm:mt-6">
-              <span className="h-px w-10 sm:w-16 bg-brand/50" />
-              <span className="tracking-[0.25em] sm:tracking-[0.35em] text-brand-dark font-medium text-xs sm:text-sm">SOFT • STRONG • SAFE</span>
+            <div className="flex items-center gap-2.5 sm:gap-4 mt-3.5 sm:mt-6">
+              <span className="h-px w-8 sm:w-16 bg-brand/50" />
+              <span className="tracking-[0.2em] sm:tracking-[0.35em] text-brand-dark font-medium text-[11px] sm:text-sm">SOFT • STRONG • SAFE</span>
             </div>
           </Reveal>
           <Reveal delay={320}>
-            <p className="mt-6 sm:mt-7 text-base sm:text-lg text-brand-deep/75 max-w-md leading-relaxed">
-              <em className="font-serif text-xl sm:text-2xl text-brand-dark not-italic italic">Pure &amp; Soft Care, Thoughtfully Made.</em>
+            <p className="mt-4 sm:mt-7 text-[15px] sm:text-lg text-brand-deep/75 max-w-md leading-relaxed">
+              <em className="font-serif text-lg sm:text-2xl text-brand-dark not-italic italic">Pure &amp; Soft Care, Thoughtfully Made.</em>
               <br />
               From ultra-soft 2-ply facial tissues to 99% pure water baby wipes — crafted gently for every family moment.
             </p>
           </Reveal>
           <Reveal delay={420}>
-            <div className="mt-8 sm:mt-10 flex flex-wrap gap-3 sm:gap-4">
-              <a href="#products" className="group rounded-full bg-brand-dark text-cream px-6 sm:px-8 py-3.5 sm:py-4 text-sm tracking-wide hover:bg-brand-deep transition shadow-lg shadow-brand/25 flex items-center gap-2">
+            <div className="mt-6 sm:mt-10 flex flex-wrap gap-2.5 sm:gap-4">
+              <a href="#products" className="group rounded-full bg-brand-dark text-cream px-5 sm:px-8 py-2.5 sm:py-4 text-xs sm:text-sm tracking-wide hover:bg-brand-deep transition shadow-lg shadow-brand/25 flex items-center gap-2">
                 Explore Products
                 <span className="transition group-hover:translate-x-1">→</span>
               </a>
               <a
                 href="#details"
                 onClick={() => onSelectProduct("wipes")}
-                className="rounded-full border border-brand/35 bg-sand/60 text-brand-deep px-6 sm:px-8 py-3.5 sm:py-4 text-sm font-medium tracking-wide hover:bg-sand transition"
+                className="rounded-full border border-brand/35 bg-sand/60 text-brand-deep px-5 sm:px-8 py-2.5 sm:py-4 text-xs sm:text-sm font-medium tracking-wide hover:bg-sand transition"
               >
                 New: Baby Wipes
               </a>
             </div>
           </Reveal>
           <Reveal delay={520}>
-            <div className="mt-10 sm:mt-14 grid grid-cols-3 max-w-md divide-x divide-brand/20">
+            <div className="mt-7 sm:mt-14 grid grid-cols-3 max-w-md divide-x divide-brand/20">
               {[["2 Ply", "Facial Tissues"], ["72 Wipes", "Baby Care"], ["99%", "Pure Water"]].map(([n, l]) => (
-                <div key={l} className="px-2.5 sm:px-4 first:pl-0">
-                  <div className="font-serif text-2xl sm:text-3xl lg:text-4xl text-brand-dark">{n}</div>
-                  <div className="text-[10px] sm:text-[11px] tracking-[0.12em] sm:tracking-[0.18em] uppercase text-brand-deep/65 mt-1">{l}</div>
+                <div key={l} className="px-2 sm:px-4 first:pl-0">
+                  <div className="font-serif text-xl sm:text-3xl lg:text-4xl text-brand-dark">{n}</div>
+                  <div className="text-[9px] sm:text-[11px] tracking-[0.1em] sm:tracking-[0.18em] uppercase text-brand-deep/65 mt-0.5 sm:mt-1">{l}</div>
                 </div>
               ))}
             </div>
           </Reveal>
         </div>
 
-        <Reveal delay={200} className="relative mt-4 lg:mt-0">
+        <Reveal delay={200} className="relative mt-2 sm:mt-4 lg:mt-0">
           <div className="absolute inset-6 rounded-full bg-brand/15 blur-3xl pointer-events-none" />
-          <div className="relative aspect-square max-w-md sm:max-w-lg lg:max-w-xl mx-auto">
+          <div className="relative aspect-square max-w-[290px] sm:max-w-lg lg:max-w-xl mx-auto">
             <div className="absolute inset-0 rounded-[40%_60%_55%_45%/50%_45%_55%_50%] bg-gradient-to-br from-sand to-[#ebdcb2] overflow-hidden shadow-2xl shadow-brand/20 animate-float">
               <picture>
                 <source srcSet="/images/hero-box.webp" type="image/webp" />
@@ -278,7 +278,7 @@ function Hero({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => void })
               </picture>
             </div>
             {/* rotating badge */}
-            <div className="absolute left-0 sm:-left-2 bottom-2 sm:bottom-10 w-24 h-24 sm:w-28 sm:h-28 lg:w-32 lg:h-32 rounded-full bg-cream shadow-xl border border-sand grid place-items-center">
+            <div className="absolute -left-2 bottom-1 sm:bottom-10 w-20 h-20 sm:w-28 sm:h-28 lg:w-32 lg:h-32 rounded-full bg-cream shadow-xl border border-sand grid place-items-center">
               <svg viewBox="0 0 100 100" className="absolute inset-0 animate-spin-slow text-brand-dark">
                 <defs><path id="c" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0" /></defs>
                 <text fontSize="10" letterSpacing="3" fill="currentColor">
@@ -291,9 +291,9 @@ function Hero({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => void })
             <a
               href="#products"
               onClick={() => onSelectProduct("wipes")}
-              className="group absolute right-0 sm:-right-4 top-2 sm:top-8 bg-cream/95 backdrop-blur rounded-2xl sm:rounded-3xl p-2 sm:p-3 pr-3.5 sm:pr-5 shadow-xl border border-sand flex items-center gap-2.5 sm:gap-3.5 hover:-translate-y-1 transition max-w-[235px] sm:max-w-none"
+              className="group absolute -right-2 sm:-right-4 top-1 sm:top-8 bg-cream/95 backdrop-blur rounded-2xl sm:rounded-3xl p-1.5 sm:p-3 pr-3 sm:pr-5 shadow-xl border border-sand flex items-center gap-2 sm:gap-3.5 hover:-translate-y-1 transition max-w-[205px] sm:max-w-none"
             >
-              <div className="w-14 h-10 sm:w-20 sm:h-14 rounded-xl sm:rounded-2xl overflow-hidden bg-sand shrink-0">
+              <div className="w-11 h-8 sm:w-20 sm:h-14 rounded-lg sm:rounded-2xl overflow-hidden bg-sand shrink-0">
                 <picture>
                   <source srcSet="/images/baby-wipes.webp" type="image/webp" />
                   <img
@@ -306,9 +306,9 @@ function Hero({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => void })
                 </picture>
               </div>
               <div className="min-w-0">
-                <div className="inline-block rounded-full bg-brand-dark text-cream text-[8px] sm:text-[9px] tracking-[0.18em] sm:tracking-[0.2em] uppercase px-2 sm:px-2.5 py-0.5 mb-0.5 sm:mb-1">New Launch</div>
-                <div className="font-serif text-sm sm:text-lg text-brand-deep leading-tight">Baby Wipes</div>
-                <div className="text-[11px] sm:text-xs text-brand font-medium truncate">72 Wipes • 99% Pure Water</div>
+                <div className="inline-block rounded-full bg-brand-dark text-cream text-[7px] sm:text-[9px] tracking-[0.16em] sm:tracking-[0.2em] uppercase px-1.5 sm:px-2.5 py-0.5 mb-0.5 sm:mb-1">New Launch</div>
+                <div className="font-serif text-xs sm:text-lg text-brand-deep leading-tight">Baby Wipes</div>
+                <div className="text-[10px] sm:text-xs text-brand font-medium truncate">72 Wipes • 99% Pure Water</div>
               </div>
             </a>
           </div>
@@ -329,11 +329,11 @@ function Marquee() {
     "Made in Bharat",
   ];
   return (
-    <div className="bg-brand-dark text-cream py-5 overflow-hidden">
+    <div className="bg-brand-dark text-cream py-3 sm:py-5 overflow-hidden">
       <div className="flex w-max animate-marquee">
         {[...items, ...items, ...items, ...items].map((t, i) => (
-          <span key={i} className="flex items-center gap-8 px-8 font-serif text-2xl italic whitespace-nowrap">
-            {t} <Logo className="w-6 h-6 opacity-70" />
+          <span key={i} className="flex items-center gap-5 sm:gap-8 px-5 sm:px-8 font-serif text-lg sm:text-2xl italic whitespace-nowrap">
+            {t} <Logo className="w-5 h-5 sm:w-6 sm:h-6 opacity-70" />
           </span>
         ))}
       </div>
@@ -344,28 +344,28 @@ function Marquee() {
 /* ---------- Our Products Showcase ---------- */
 function Products({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => void }) {
   return (
-    <section id="products" className="py-16 sm:py-24 lg:py-32 bg-sand/35 border-b border-sand">
+    <section id="products" className="py-11 sm:py-24 lg:py-32 bg-sand/35 border-b border-sand">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 sm:gap-6 mb-10 sm:mb-14 lg:mb-16">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-3 sm:gap-6 mb-7 sm:mb-14 lg:mb-16">
           <Reveal>
-            <p className="text-xs tracking-[0.35em] uppercase text-brand mb-3 sm:mb-4">Our Collection</p>
-            <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-brand-deep leading-tight">
+            <p className="text-[11px] sm:text-xs tracking-[0.3em] sm:tracking-[0.35em] uppercase text-brand mb-2 sm:mb-4">Our Collection</p>
+            <h2 className="font-serif text-3xl sm:text-5xl lg:text-6xl text-brand-deep leading-tight">
               Crafted for <span className="italic text-brand-dark">everyday care</span>
             </h2>
           </Reveal>
           <Reveal delay={120}>
-            <p className="text-brand-deep/75 max-w-md text-base sm:text-lg leading-relaxed">
+            <p className="text-brand-deep/75 max-w-md text-sm sm:text-lg leading-relaxed">
               Two essential personal care lines designed with gentle fibers, skin-safe purity, and thoughtful packaging.
             </p>
           </Reveal>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
+        <div className="grid md:grid-cols-2 gap-5 sm:gap-6 lg:gap-8">
           {/* Product 1: Facial Tissues */}
           <Reveal>
-            <article className="group h-full rounded-[2.5rem] bg-cream border border-sand p-6 sm:p-8 flex flex-col justify-between shadow-xl shadow-brand/5 hover:border-brand/35 transition">
+            <article className="group h-full rounded-3xl sm:rounded-[2.5rem] bg-cream border border-sand p-4 sm:p-8 flex flex-col justify-between shadow-xl shadow-brand/5 hover:border-brand/35 transition">
               <div>
-                <div className="relative rounded-[1.8rem] overflow-hidden aspect-[4/3] bg-sand/60">
+                <div className="relative rounded-2xl sm:rounded-[1.8rem] overflow-hidden aspect-[16/10] sm:aspect-[4/3] bg-sand/60">
                   <picture>
                     <source srcSet="/images/hero-box.webp" type="image/webp" />
                     <img
@@ -378,33 +378,33 @@ function Products({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => voi
                       className="w-full h-full object-cover group-hover:scale-105 transition duration-700"
                     />
                   </picture>
-                  <span className="absolute top-4 left-4 rounded-full bg-cream/95 backdrop-blur px-4 py-1.5 text-xs font-medium tracking-[0.18em] uppercase text-brand-deep shadow">
+                  <span className="absolute top-3 left-3 sm:top-4 sm:left-4 rounded-full bg-cream/95 backdrop-blur px-3 sm:px-4 py-1 sm:py-1.5 text-[10px] sm:text-xs font-medium tracking-[0.15em] sm:tracking-[0.18em] uppercase text-brand-deep shadow">
                     01 · Facial Care
                   </span>
                 </div>
 
-                <div className="mt-7 flex flex-wrap items-center justify-between gap-3">
-                  <h3 className="font-serif text-3xl sm:text-4xl text-brand-deep">Orneco Facial Tissues</h3>
-                  <span className="rounded-full bg-sand px-4 py-1.5 text-xs font-semibold text-brand-deep">100 Pulls • 2 Ply</span>
+                <div className="mt-4 sm:mt-7 flex flex-wrap items-center justify-between gap-2 sm:gap-3">
+                  <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-brand-deep">Orneco Facial Tissues</h3>
+                  <span className="rounded-full bg-sand px-3 sm:px-4 py-1 sm:py-1.5 text-[11px] sm:text-xs font-semibold text-brand-deep">100 Pulls • 2 Ply</span>
                 </div>
 
-                <p className="mt-4 text-brand-deep/75 leading-relaxed">
+                <p className="mt-2.5 sm:mt-4 text-sm sm:text-base text-brand-deep/75 leading-relaxed">
                   Ultra-soft, strong, and highly absorbent 2-ply tissues crafted from 100% virgin wood pulp. Free from optical brighteners and safe for sensitive faces.
                 </p>
 
-                <div className="mt-6 flex flex-wrap gap-2 text-xs font-medium text-brand-dark">
-                  <span className="rounded-full bg-brand/10 px-3.5 py-1.5">200 Sheets (18 × 19 cm)</span>
-                  <span className="rounded-full bg-brand/10 px-3.5 py-1.5">100% Virgin Pulp</span>
-                  <span className="rounded-full bg-brand/10 px-3.5 py-1.5">Chlorine &amp; OBA Free</span>
+                <div className="mt-4 sm:mt-6 flex flex-wrap gap-1.5 sm:gap-2 text-[11px] sm:text-xs font-medium text-brand-dark">
+                  <span className="rounded-full bg-brand/10 px-3 sm:px-3.5 py-1 sm:py-1.5">200 Sheets (18 × 19 cm)</span>
+                  <span className="rounded-full bg-brand/10 px-3 sm:px-3.5 py-1 sm:py-1.5">100% Virgin Pulp</span>
+                  <span className="rounded-full bg-brand/10 px-3 sm:px-3.5 py-1 sm:py-1.5">Chlorine &amp; OBA Free</span>
                 </div>
               </div>
 
-              <div className="mt-8 pt-6 border-t border-sand flex flex-wrap items-center justify-between gap-3">
+              <div className="mt-5 pt-4 sm:mt-8 sm:pt-6 border-t border-sand flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">
                 <a
                   href={getWhatsAppUrl(WHATSAPP_OPTIONS[1].message)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-[#072613] px-5 py-3 text-xs font-semibold tracking-wide transition shadow-sm"
+                  className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-brand-dark hover:bg-brand-deep text-cream px-4 sm:px-5 py-2.5 sm:py-3 text-xs font-medium tracking-wide transition shadow-sm"
                 >
                   {Icon.whatsapp}
                   <span>Chat on WhatsApp</span>
@@ -412,7 +412,7 @@ function Products({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => voi
                 <a
                   href="#details"
                   onClick={() => onSelectProduct("tissues")}
-                  className="inline-flex items-center gap-2 rounded-full bg-brand-dark text-cream px-5 py-3 text-xs font-medium tracking-wide hover:bg-brand-deep transition"
+                  className="inline-flex items-center gap-2 rounded-full border border-brand/35 bg-sand/60 hover:bg-sand text-brand-deep px-4 sm:px-5 py-2.5 sm:py-3 text-xs font-medium tracking-wide transition"
                 >
                   View Specs <span>→</span>
                 </a>
@@ -422,9 +422,9 @@ function Products({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => voi
 
           {/* Product 2: Baby Wipes */}
           <Reveal delay={140}>
-            <article className="group h-full rounded-[2.5rem] bg-gradient-to-b from-sand/85 to-cream border-2 border-brand/25 p-6 sm:p-8 flex flex-col justify-between shadow-xl shadow-brand/10 hover:border-brand/50 transition">
+            <article className="group h-full rounded-3xl sm:rounded-[2.5rem] bg-gradient-to-b from-sand/85 to-cream border-2 border-brand/25 p-4 sm:p-8 flex flex-col justify-between shadow-xl shadow-brand/10 hover:border-brand/50 transition">
               <div>
-                <div className="relative rounded-[1.8rem] overflow-hidden aspect-[4/3] bg-brand/10">
+                <div className="relative rounded-2xl sm:rounded-[1.8rem] overflow-hidden aspect-[16/10] sm:aspect-[4/3] bg-brand/10">
                   <picture>
                     <source srcSet="/images/baby-wipes.webp" type="image/webp" />
                     <img
@@ -437,39 +437,39 @@ function Products({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => voi
                       className="w-full h-full object-cover group-hover:scale-105 transition duration-700"
                     />
                   </picture>
-                  <div className="absolute top-4 left-4 flex flex-wrap gap-2">
-                    <span className="rounded-full bg-brand-dark text-cream px-4 py-1.5 text-xs font-medium tracking-[0.18em] uppercase shadow">
+                  <div className="absolute top-3 left-3 sm:top-4 sm:left-4 flex flex-wrap gap-1.5 sm:gap-2">
+                    <span className="rounded-full bg-brand-dark text-cream px-3 sm:px-4 py-1 sm:py-1.5 text-[10px] sm:text-xs font-medium tracking-[0.15em] sm:tracking-[0.18em] uppercase shadow">
                       02 · New Launch
                     </span>
-                    <span className="rounded-full bg-sand text-brand-deep px-3.5 py-1.5 text-xs font-semibold shadow">
+                    <span className="rounded-full bg-sand text-brand-deep px-3 sm:px-3.5 py-1 sm:py-1.5 text-[10px] sm:text-xs font-semibold shadow">
                       Clinically Tested
                     </span>
                   </div>
                 </div>
 
-                <div className="mt-7 flex flex-wrap items-center justify-between gap-3">
-                  <h3 className="font-serif text-3xl sm:text-4xl text-brand-deep">Orneco Baby Wipes</h3>
-                  <span className="rounded-full bg-brand-dark text-cream px-4 py-1.5 text-xs font-semibold">72 Wipes</span>
+                <div className="mt-4 sm:mt-7 flex flex-wrap items-center justify-between gap-2 sm:gap-3">
+                  <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-brand-deep">Orneco Baby Wipes</h3>
+                  <span className="rounded-full bg-brand-dark text-cream px-3 sm:px-4 py-1 sm:py-1.5 text-[11px] sm:text-xs font-semibold">72 Wipes</span>
                 </div>
 
-                <p className="mt-4 text-brand-deep/75 leading-relaxed">
+                <p className="mt-2.5 sm:mt-4 text-sm sm:text-base text-brand-deep/75 leading-relaxed">
                   Crafted with 99% pure water and ultra-soft fabric for delicate baby skin. Packed in a moisture-lock flip-top dispenser that keeps every wipe fresh, strong, and soothing.
                 </p>
 
-                <div className="mt-6 flex flex-wrap gap-2 text-xs font-medium text-brand-dark">
-                  <span className="rounded-full bg-white/80 border border-brand/20 px-3.5 py-1.5">✓ 99% Pure Water</span>
-                  <span className="rounded-full bg-white/80 border border-brand/20 px-3.5 py-1.5">✓ Alcohol Free</span>
-                  <span className="rounded-full bg-white/80 border border-brand/20 px-3.5 py-1.5">✓ Ultra Soft</span>
-                  <span className="rounded-full bg-white/80 border border-brand/20 px-3.5 py-1.5">✓ Dermatologically Tested</span>
+                <div className="mt-4 sm:mt-6 flex flex-wrap gap-1.5 sm:gap-2 text-[11px] sm:text-xs font-medium text-brand-dark">
+                  <span className="rounded-full bg-white/80 border border-brand/20 px-3 sm:px-3.5 py-1 sm:py-1.5">✓ 99% Pure Water</span>
+                  <span className="rounded-full bg-white/80 border border-brand/20 px-3 sm:px-3.5 py-1 sm:py-1.5">✓ Alcohol Free</span>
+                  <span className="rounded-full bg-white/80 border border-brand/20 px-3 sm:px-3.5 py-1 sm:py-1.5">✓ Ultra Soft</span>
+                  <span className="rounded-full bg-white/80 border border-brand/20 px-3 sm:px-3.5 py-1 sm:py-1.5">✓ Dermatologically Tested</span>
                 </div>
               </div>
 
-              <div className="mt-8 pt-6 border-t border-brand/15 flex flex-wrap items-center justify-between gap-3">
+              <div className="mt-5 pt-4 sm:mt-8 sm:pt-6 border-t border-brand/15 flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">
                 <a
                   href={getWhatsAppUrl(WHATSAPP_OPTIONS[0].message)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-[#072613] px-5 py-3 text-xs font-semibold tracking-wide transition shadow-sm"
+                  className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-brand-dark hover:bg-brand-deep text-cream px-4 sm:px-5 py-2.5 sm:py-3 text-xs font-medium tracking-wide transition shadow-sm"
                 >
                   {Icon.whatsapp}
                   <span>Chat on WhatsApp</span>
@@ -477,7 +477,7 @@ function Products({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => voi
                 <a
                   href="#details"
                   onClick={() => onSelectProduct("wipes")}
-                  className="inline-flex items-center gap-2 rounded-full bg-brand-dark text-cream px-5 py-3 text-xs font-medium tracking-wide hover:bg-brand-deep transition"
+                  className="inline-flex items-center gap-2 rounded-full border border-brand/35 bg-sand/60 hover:bg-sand text-brand-deep px-4 sm:px-5 py-2.5 sm:py-3 text-xs font-medium tracking-wide transition"
                 >
                   View Specs <span>→</span>
                 </a>
@@ -493,10 +493,10 @@ function Products({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => voi
 /* ---------- About ---------- */
 function About() {
   return (
-    <section id="about" className="relative py-16 sm:py-24 lg:py-32 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-        <Reveal className="lg:col-span-5 relative mb-6 sm:mb-8 lg:mb-0">
-          <div className="relative rounded-[2rem] overflow-hidden aspect-[4/5] shadow-2xl shadow-brand/15 border border-sand">
+    <section id="about" className="relative py-11 sm:py-24 lg:py-32 overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-14 items-center">
+        <Reveal className="lg:col-span-5 relative mb-2 sm:mb-8 lg:mb-0">
+          <div className="relative rounded-3xl sm:rounded-[2rem] overflow-hidden aspect-[4/3] sm:aspect-[4/5] shadow-2xl shadow-brand/15 border border-sand">
             <picture>
               <source srcSet="/images/texture.webp" type="image/webp" />
               <img
@@ -510,37 +510,37 @@ function About() {
               />
             </picture>
           </div>
-          <div className="absolute bottom-3 right-3 sm:-bottom-8 sm:-right-4 lg:-right-10 bg-brand-dark text-cream rounded-2xl sm:rounded-3xl p-5 sm:p-7 max-w-[205px] sm:max-w-[230px] shadow-xl">
-            <Logo className="w-8 h-8 sm:w-10 sm:h-10 mb-2 sm:mb-3 opacity-85" />
-            <p className="font-serif text-lg sm:text-xl leading-snug italic">"Soft, strong, and safe for every moment"</p>
+          <div className="absolute bottom-3 right-3 sm:-bottom-8 sm:-right-4 lg:-right-10 bg-brand-dark text-cream rounded-2xl sm:rounded-3xl p-3.5 sm:p-7 max-w-[175px] sm:max-w-[230px] shadow-xl">
+            <Logo className="w-6 h-6 sm:w-10 sm:h-10 mb-1.5 sm:mb-3 opacity-85" />
+            <p className="font-serif text-sm sm:text-xl leading-snug italic">"Soft, strong, and safe for every moment"</p>
           </div>
         </Reveal>
 
         <div className="lg:col-span-7 lg:pl-10">
           <Reveal>
-            <p className="text-xs tracking-[0.35em] uppercase text-brand mb-3 sm:mb-4">Our Philosophy</p>
-            <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-brand-deep leading-tight">
+            <p className="text-[11px] sm:text-xs tracking-[0.3em] sm:tracking-[0.35em] uppercase text-brand mb-2 sm:mb-4">Our Philosophy</p>
+            <h2 className="font-serif text-3xl sm:text-5xl lg:text-6xl text-brand-deep leading-tight">
               Why <span className="text-brand-dark italic">Orneco</span>
               <span className="text-brand-dark">?</span>
             </h2>
           </Reveal>
           <Reveal delay={120}>
-            <p className="mt-8 text-lg leading-relaxed text-brand-deep/75">
+            <p className="mt-4 sm:mt-8 text-[15px] sm:text-lg leading-relaxed text-brand-deep/75">
               At Orneco, we believe everyday essentials should feel anything but ordinary. Whether it is our 2-ply facial tissues or our 99% pure water baby wipes, we combine <strong className="text-brand-dark font-medium">softness, strength, hygiene,</strong> and <strong className="text-brand-dark font-medium">refined design</strong> for complete family trust.
             </p>
           </Reveal>
           <Reveal delay={200}>
-            <p className="mt-5 text-lg leading-relaxed text-brand-deep/75">
+            <p className="mt-3 sm:mt-5 text-[15px] sm:text-lg leading-relaxed text-brand-deep/75">
               From ultra-gentle virgin fibers to clinically and dermatologically tested formulas, every detail is thoughtfully considered.
             </p>
           </Reveal>
           <Reveal delay={280}>
-            <div className="mt-12 grid sm:grid-cols-3 gap-4">
-              {[["Soft", "Gentle on baby & adult skin"], ["Strong", "Won't tear during use"], ["Safe", "Alcohol & OBA free care"]].map(([t, s], i) => (
-                <div key={t} className="rounded-2xl border border-sand bg-sand/40 p-5 hover:border-brand/40 hover:-translate-y-1 transition">
-                  <div className="font-serif text-3xl text-brand/40">0{i + 1}</div>
-                  <div className="font-medium mt-2">{t}</div>
-                  <div className="text-sm text-brand-deep/65">{s}</div>
+            <div className="mt-6 sm:mt-12 grid grid-cols-3 gap-2.5 sm:gap-4">
+              {[["Soft", "Gentle on skin"], ["Strong", "Won't tear apart"], ["Safe", "Alcohol & OBA free"]].map(([t, s], i) => (
+                <div key={t} className="rounded-xl sm:rounded-2xl border border-sand bg-sand/40 p-3 sm:p-5 hover:border-brand/40 hover:-translate-y-1 transition">
+                  <div className="font-serif text-xl sm:text-3xl text-brand/40">0{i + 1}</div>
+                  <div className="font-medium text-sm sm:text-base mt-1 sm:mt-2">{t}</div>
+                  <div className="text-[11px] sm:text-sm text-brand-deep/65 leading-snug mt-0.5">{s}</div>
                 </div>
               ))}
             </div>
@@ -571,25 +571,25 @@ function Benefits() {
     },
   ];
   return (
-    <section id="benefits" className="relative bg-brand-deep text-cream py-16 sm:py-24 lg:py-32 overflow-hidden">
-      <Logo className="absolute -right-24 sm:-right-32 -bottom-24 sm:-bottom-32 w-[360px] sm:w-[560px] h-[360px] sm:h-[560px] text-lavender opacity-[0.06] pointer-events-none" />
+    <section id="benefits" className="relative bg-brand-deep text-cream py-11 sm:py-24 lg:py-32 overflow-hidden">
+      <Logo className="absolute -right-24 sm:-right-32 -bottom-24 sm:-bottom-32 w-[280px] sm:w-[560px] h-[280px] sm:h-[560px] text-lavender opacity-[0.06] pointer-events-none" />
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6">
         <Reveal className="text-center max-w-2xl mx-auto">
-          <p className="text-xs tracking-[0.35em] uppercase text-lavender/75 mb-3 sm:mb-4">Benefits</p>
-          <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-tight">
+          <p className="text-[11px] sm:text-xs tracking-[0.3em] sm:tracking-[0.35em] uppercase text-lavender/75 mb-2 sm:mb-4">Benefits</p>
+          <h2 className="font-serif text-3xl sm:text-5xl lg:text-6xl leading-tight">
             Care you can <span className="italic text-lavender">feel</span>
           </h2>
         </Reveal>
-        <div className="mt-12 sm:mt-16 lg:mt-20 grid sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6">
+        <div className="mt-8 sm:mt-16 lg:mt-20 grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-5 lg:gap-6">
           {items.map((b, i) => (
             <Reveal key={b.title} delay={i * 130}>
-              <div className="group relative h-full rounded-[2rem] border border-lavender/20 bg-cream/[0.04] p-7 sm:p-8 lg:p-10 hover:bg-cream hover:text-brand-deep transition-all duration-500">
-                <div className="absolute inset-3 rounded-[1.6rem] border border-dashed border-lavender/20 group-hover:border-brand/25 pointer-events-none transition" />
-                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-lavender/15 text-lavender group-hover:bg-brand-dark group-hover:text-cream grid place-items-center transition">
+              <div className="group relative h-full rounded-3xl sm:rounded-[2rem] border border-lavender/20 bg-cream/[0.04] p-5 sm:p-8 lg:p-10 hover:bg-cream hover:text-brand-deep transition-all duration-500">
+                <div className="absolute inset-2.5 sm:inset-3 rounded-[1.25rem] sm:rounded-[1.6rem] border border-dashed border-lavender/20 group-hover:border-brand/25 pointer-events-none transition" />
+                <div className="w-12 h-12 sm:w-20 sm:h-20 rounded-full bg-lavender/15 text-lavender group-hover:bg-brand-dark group-hover:text-cream grid place-items-center transition [&>svg]:w-7 [&>svg]:h-7 sm:[&>svg]:w-12 sm:[&>svg]:h-12">
                   {b.icon}
                 </div>
-                <h3 className="font-serif text-2xl sm:text-3xl mt-6 sm:mt-8">{b.title}</h3>
-                <p className="mt-3 sm:mt-4 text-cream/75 group-hover:text-brand-deep/75 leading-relaxed transition">{b.text}</p>
+                <h3 className="font-serif text-xl sm:text-3xl mt-4 sm:mt-8">{b.title}</h3>
+                <p className="mt-2 sm:mt-4 text-sm sm:text-base text-cream/75 group-hover:text-brand-deep/75 leading-relaxed transition">{b.text}</p>
               </div>
             </Reveal>
           ))}
@@ -610,33 +610,33 @@ function Better() {
     ["Made for Everyday Life", "Nursery, diaper bag, home, office, car or travel — always ready."],
   ];
   return (
-    <section id="why" className="py-16 sm:py-24 lg:py-32">
+    <section id="why" className="py-11 sm:py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="grid lg:grid-cols-12 gap-6 sm:gap-10 lg:gap-12 items-end mb-12 sm:mb-16">
+        <div className="grid lg:grid-cols-12 gap-4 sm:gap-10 lg:gap-12 items-end mb-7 sm:mb-16">
           <Reveal className="lg:col-span-7">
-            <p className="text-xs tracking-[0.35em] uppercase text-brand mb-3 sm:mb-4">The Difference</p>
-            <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-brand-deep leading-tight">
+            <p className="text-[11px] sm:text-xs tracking-[0.3em] sm:tracking-[0.35em] uppercase text-brand mb-2 sm:mb-4">The Difference</p>
+            <h2 className="font-serif text-3xl sm:text-5xl lg:text-6xl text-brand-deep leading-tight">
               What makes <span className="italic text-brand-dark">Orneco</span> better?
             </h2>
           </Reveal>
           <Reveal delay={120} className="lg:col-span-5">
-            <p className="text-brand-deep/70 text-base sm:text-lg leading-relaxed">
+            <p className="text-brand-deep/70 text-sm sm:text-lg leading-relaxed">
               Six promises we keep in every box and pack — because the little moments in family life deserve gentle care.
             </p>
           </Reveal>
         </div>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-brand/15 rounded-[2rem] overflow-hidden border border-brand/15">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-brand/15 rounded-3xl sm:rounded-[2rem] overflow-hidden border border-brand/15">
           {points.map(([t, d], i) => (
             <Reveal key={t} delay={(i % 3) * 100} className="bg-cream">
-              <div className="group p-7 sm:p-8 lg:p-10 h-full hover:bg-sand/40 transition">
+              <div className="group p-5 sm:p-8 lg:p-10 h-full hover:bg-sand/40 transition">
                 <div className="flex items-center justify-between">
-                  <span className="w-11 h-11 rounded-full bg-brand/10 text-brand-dark grid place-items-center group-hover:bg-brand-dark group-hover:text-cream transition">
+                  <span className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-brand/10 text-brand-dark grid place-items-center group-hover:bg-brand-dark group-hover:text-cream transition">
                     {Icon.check}
                   </span>
-                  <span className="font-serif text-4xl sm:text-5xl text-brand/15 group-hover:text-brand/30 transition">0{i + 1}</span>
+                  <span className="font-serif text-3xl sm:text-5xl text-brand/15 group-hover:text-brand/30 transition">0{i + 1}</span>
                 </div>
-                <h3 className="font-medium text-lg sm:text-xl mt-5 sm:mt-6">{t}</h3>
-                <p className="text-brand-deep/65 mt-2 leading-relaxed text-sm sm:text-base">{d}</p>
+                <h3 className="font-medium text-base sm:text-xl mt-3.5 sm:mt-6">{t}</h3>
+                <p className="text-brand-deep/65 mt-1.5 sm:mt-2 leading-relaxed text-xs sm:text-base">{d}</p>
               </div>
             </Reveal>
           ))}
@@ -649,7 +649,7 @@ function Better() {
 /* ---------- Lifestyle banner ---------- */
 function Lifestyle() {
   return (
-    <section className="relative h-[60vh] sm:h-[70vh] lg:h-[80vh] min-h-[420px] sm:min-h-[520px] overflow-hidden">
+    <section className="relative h-[44vh] min-h-[300px] sm:h-[70vh] sm:min-h-[520px] lg:h-[80vh] overflow-hidden">
       <picture>
         <source srcSet="/images/lifestyle.webp" type="image/webp" />
         <img
@@ -665,11 +665,11 @@ function Lifestyle() {
       <div className="absolute inset-0 bg-gradient-to-r from-brand-deep/90 via-brand-deep/60 to-brand-deep/20 sm:to-transparent" />
       <div className="relative h-full max-w-7xl mx-auto px-4 sm:px-6 flex items-center">
         <Reveal className="max-w-xl text-cream">
-          <Logo className="w-11 h-11 sm:w-14 sm:h-14 mb-4 sm:mb-6 text-lavender opacity-95" />
-          <h2 className="font-serif text-4xl sm:text-5xl lg:text-7xl leading-[1.05] italic">
+          <Logo className="w-9 h-9 sm:w-14 sm:h-14 mb-3 sm:mb-6 text-lavender opacity-95" />
+          <h2 className="font-serif text-3xl sm:text-5xl lg:text-7xl leading-[1.05] italic">
             For every face, every baby, every day.
           </h2>
-          <p className="mt-4 sm:mt-6 text-cream/85 text-base sm:text-lg">Thoughtful care and gentle hygiene for your nursery, home, office, and travel.</p>
+          <p className="mt-3 sm:mt-6 text-cream/85 text-sm sm:text-lg">Thoughtful care and gentle hygiene for your nursery, home, office, and travel.</p>
         </Reveal>
       </div>
     </section>
@@ -700,50 +700,50 @@ function Details({ activeTab, onSelectTab }: { activeTab: ProductKey; onSelectTa
   const specs = isWipes ? wipeSpecs : tissueSpecs;
 
   return (
-    <section id="details" className="py-16 sm:py-24 lg:py-32">
+    <section id="details" className="py-11 sm:py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="flex flex-wrap items-center justify-center gap-3 mb-10 sm:mb-14">
+        <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-7 sm:mb-14">
           <button
             onClick={() => onSelectTab("wipes")}
-            className={`rounded-full px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-medium transition ${
+            className={`rounded-full px-4 sm:px-6 py-2 sm:py-3 text-xs sm:text-sm font-medium transition ${
               isWipes
                 ? "bg-brand-dark text-cream shadow-lg shadow-brand/25"
                 : "bg-sand/60 text-brand-deep hover:bg-sand"
             }`}
           >
-            Baby Wipes (72 Wipes)
+            Baby Wipes
           </button>
           <button
             onClick={() => onSelectTab("tissues")}
-            className={`rounded-full px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-medium transition ${
+            className={`rounded-full px-4 sm:px-6 py-2 sm:py-3 text-xs sm:text-sm font-medium transition ${
               !isWipes
                 ? "bg-brand-dark text-cream shadow-lg shadow-brand/25"
                 : "bg-sand/60 text-brand-deep hover:bg-sand"
             }`}
           >
-            Facial Tissues (100 Pulls)
+            Facial Tissues
           </button>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-7 sm:gap-10 lg:gap-16 items-center">
           <Reveal>
-            <div className="relative rounded-[2rem] sm:rounded-[2.5rem] bg-brand-dark p-7 sm:p-10 lg:p-14 text-cream overflow-hidden shadow-2xl shadow-brand/20">
-              <Logo className="absolute -right-12 sm:-right-16 -top-12 sm:-top-16 w-56 sm:w-80 h-56 sm:h-80 opacity-10 text-sand pointer-events-none" />
+            <div className="relative rounded-3xl sm:rounded-[2.5rem] bg-brand-dark p-6 sm:p-10 lg:p-14 text-cream overflow-hidden shadow-2xl shadow-brand/20">
+              <Logo className="absolute -right-10 sm:-right-16 -top-10 sm:-top-16 w-40 sm:w-80 h-40 sm:h-80 opacity-10 text-sand pointer-events-none" />
               <div className="relative">
-                <span className="inline-block border border-dashed border-sand/50 text-sand rounded-full px-4 py-1 text-xs tracking-[0.3em] uppercase">
+                <span className="inline-block border border-dashed border-sand/50 text-sand rounded-full px-3.5 sm:px-4 py-1 text-[10px] sm:text-xs tracking-[0.25em] sm:tracking-[0.3em] uppercase">
                   {isWipes ? "Baby Wipes" : "Facial Tissues"}
                 </span>
-                <div className="font-serif text-5xl sm:text-6xl lg:text-7xl mt-7 sm:mt-8 leading-none">
+                <div className="font-serif text-4xl sm:text-6xl lg:text-7xl mt-5 sm:mt-8 leading-none">
                   {isWipes ? "72 Wipes" : "2 Ply"}
                 </div>
-                <div className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-none italic text-sand mt-2">
+                <div className="font-serif text-3xl sm:text-5xl lg:text-6xl leading-none italic text-sand mt-1.5 sm:mt-2">
                   {isWipes ? "99% Pure Water" : "100 Pulls"}
                 </div>
-                <div className="mt-8 sm:mt-10 h-px bg-cream/20" />
-                <div className="mt-7 sm:mt-8 flex flex-wrap sm:flex-nowrap items-center gap-4 sm:gap-6">
-                  <div className="flex -space-x-3 shrink-0">
+                <div className="mt-6 sm:mt-10 h-px bg-cream/20" />
+                <div className="mt-5 sm:mt-8 flex flex-wrap sm:flex-nowrap items-center gap-3.5 sm:gap-6">
+                  <div className="flex -space-x-2.5 sm:-space-x-3 shrink-0">
                     {(isWipes ? ["Soft", "Strong", "Safe"] : ["Pure", "Soft", "Safe"]).map((t) => (
-                      <span key={t} className="w-13 h-13 sm:w-16 sm:h-16 rounded-full bg-sand text-brand-deep grid place-items-center text-[11px] sm:text-xs font-semibold border-4 border-brand-dark">
+                      <span key={t} className="w-11 h-11 sm:w-16 sm:h-16 rounded-full bg-sand text-brand-deep grid place-items-center text-[10px] sm:text-xs font-semibold border-[3px] sm:border-4 border-brand-dark">
                         {t}
                       </span>
                     ))}
@@ -760,17 +760,17 @@ function Details({ activeTab, onSelectTab }: { activeTab: ProductKey; onSelectTa
 
           <div>
             <Reveal>
-              <p className="text-xs tracking-[0.35em] uppercase text-brand mb-3 sm:mb-4">Product Details</p>
-              <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-brand-deep leading-tight">
+              <p className="text-[11px] sm:text-xs tracking-[0.3em] sm:tracking-[0.35em] uppercase text-brand mb-2 sm:mb-4">Product Details</p>
+              <h2 className="font-serif text-3xl sm:text-5xl lg:text-6xl text-brand-deep leading-tight">
                 Inside every <span className="italic text-brand-dark">{isWipes ? "pack" : "box"}</span>
               </h2>
             </Reveal>
             <Reveal delay={120}>
-              <dl className="mt-8 sm:mt-10 divide-y divide-brand/15 border-y border-brand/15">
+              <dl className="mt-5 sm:mt-10 divide-y divide-brand/15 border-y border-brand/15">
                 {specs.map(([k, v]) => (
-                  <div key={k} className="flex justify-between items-center gap-4 py-4 sm:py-5 group">
-                    <dt className="text-sm sm:text-base text-brand-deep/65 group-hover:text-brand-dark transition shrink-0">{k}</dt>
-                    <dd className="text-sm sm:text-base font-medium text-brand-deep text-right">{v}</dd>
+                  <div key={k} className="flex justify-between items-center gap-4 py-3 sm:py-5 group">
+                    <dt className="text-xs sm:text-base text-brand-deep/65 group-hover:text-brand-dark transition shrink-0">{k}</dt>
+                    <dd className="text-xs sm:text-base font-medium text-brand-deep text-right">{v}</dd>
                   </div>
                 ))}
               </dl>
@@ -809,19 +809,19 @@ function FAQ() {
   ];
 
   return (
-    <section id="faq" className="py-16 sm:py-24 lg:py-32 bg-sand/30 border-t border-sand">
+    <section id="faq" className="py-11 sm:py-24 lg:py-32 bg-sand/30 border-t border-sand">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
-        <Reveal className="text-center max-w-2xl mx-auto mb-10 sm:mb-16">
-          <p className="text-xs tracking-[0.35em] uppercase text-brand mb-3 sm:mb-4">Got Questions?</p>
-          <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-brand-deep leading-tight">
+        <Reveal className="text-center max-w-2xl mx-auto mb-7 sm:mb-16">
+          <p className="text-[11px] sm:text-xs tracking-[0.3em] sm:tracking-[0.35em] uppercase text-brand mb-2 sm:mb-4">Got Questions?</p>
+          <h2 className="font-serif text-3xl sm:text-5xl lg:text-6xl text-brand-deep leading-tight">
             Frequently Asked <span className="italic text-brand-dark">Questions</span>
           </h2>
-          <p className="mt-4 sm:mt-5 text-brand-deep/70 text-base sm:text-lg">
+          <p className="mt-3 sm:mt-5 text-brand-deep/70 text-sm sm:text-lg">
             Everything you need to know about Orneco Baby Wipes, Facial Tissues, and everyday skin safety.
           </p>
         </Reveal>
 
-        <div className="space-y-3 sm:space-y-4">
+        <div className="space-y-2.5 sm:space-y-4">
           {faqs.map((faq, idx) => {
             const isOpen = openIndex === idx;
             return (
@@ -829,20 +829,20 @@ function FAQ() {
                 <div className={`rounded-2xl sm:rounded-3xl border transition-all duration-300 overflow-hidden ${isOpen ? "bg-white border-brand/40 shadow-lg shadow-brand/5" : "bg-cream/85 border-sand hover:border-brand/25"}`}>
                   <button
                     onClick={() => setOpenIndex(isOpen ? null : idx)}
-                    className="w-full py-5 px-5 sm:py-6 sm:px-8 flex items-center justify-between text-left gap-4"
+                    className="w-full py-3.5 px-4 sm:py-6 sm:px-8 flex items-center justify-between text-left gap-3 sm:gap-4"
                     aria-expanded={isOpen}
                   >
-                    <span className="font-serif text-lg sm:text-xl lg:text-2xl text-brand-deep">
+                    <span className="font-serif text-base sm:text-xl lg:text-2xl text-brand-deep">
                       {faq.q}
                     </span>
-                    <span className={`w-9 h-9 shrink-0 rounded-full grid place-items-center transition-all duration-300 ${isOpen ? "bg-brand-dark text-cream rotate-180" : "bg-brand/10 text-brand-dark"}`}>
+                    <span className={`w-8 h-8 sm:w-9 sm:h-9 shrink-0 rounded-full grid place-items-center transition-all duration-300 ${isOpen ? "bg-brand-dark text-cream rotate-180" : "bg-brand/10 text-brand-dark"}`}>
                       <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
                         <path d="M19 9l-7 7-7-7" />
                       </svg>
                     </span>
                   </button>
                   {isOpen && (
-                    <div className="px-5 pb-6 sm:px-8 sm:pb-7 pt-1 text-brand-deep/75 leading-relaxed text-sm sm:text-base border-t border-brand/10">
+                    <div className="px-4 pb-4 sm:px-8 sm:pb-7 pt-1 text-brand-deep/75 leading-relaxed text-xs sm:text-base border-t border-brand/10">
                       {faq.a}
                     </div>
                   )}
@@ -900,87 +900,87 @@ const POLICIES: Record<string, { title: string; content: string[] }> = {
 /* ---------- Contact ---------- */
 function Contact() {
   return (
-    <section id="contact" className="py-16 sm:py-24 lg:py-32">
+    <section id="contact" className="py-11 sm:py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <Reveal>
-          <div className="relative rounded-[2rem] sm:rounded-[2.5rem] bg-sand/70 overflow-hidden px-5 py-12 sm:px-8 sm:py-16 lg:p-20 text-center border border-sand">
-            <Logo className="w-12 h-12 sm:w-16 sm:h-16 mx-auto text-brand-dark" />
-            <p className="text-xs tracking-[0.35em] uppercase text-brand mt-5 sm:mt-6">Mfg &amp; Mktd by</p>
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-6xl text-brand-deep mt-3">Orneco Health Care Pvt. Ltd.</h2>
-            <p className="mt-4 sm:mt-5 text-sm sm:text-base text-brand-deep/70 max-w-xl mx-auto">
+          <div className="relative rounded-3xl sm:rounded-[2.5rem] bg-sand/70 overflow-hidden px-4 py-8 sm:px-8 sm:py-16 lg:p-20 text-center border border-sand">
+            <Logo className="w-10 h-10 sm:w-16 sm:h-16 mx-auto text-brand-dark" />
+            <p className="text-[11px] sm:text-xs tracking-[0.3em] sm:tracking-[0.35em] uppercase text-brand mt-3.5 sm:mt-6">Mfg &amp; Mktd by</p>
+            <h2 className="font-serif text-2xl sm:text-4xl lg:text-6xl text-brand-deep mt-2 sm:mt-3">Orneco Health Care Pvt. Ltd.</h2>
+            <p className="mt-2.5 sm:mt-5 text-xs sm:text-base text-brand-deep/70 max-w-xl mx-auto">
               Have a question, feedback, or a distribution enquiry? Our customer care team is happy to help.
             </p>
 
-            <div className="mt-9 sm:mt-12 max-w-6xl mx-auto space-y-4 sm:space-y-5">
+            <div className="mt-6 sm:mt-12 max-w-6xl mx-auto space-y-3 sm:space-y-5">
               <a
                 href={getWhatsAppUrl("Hi Orneco Team, I have an enquiry from ornecoindia.com.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group bg-cream rounded-2xl sm:rounded-3xl p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-left border border-[#25D366]/35 hover:border-[#25D366] hover:shadow-xl hover:shadow-[#25D366]/15 hover:-translate-y-0.5 transition"
+                className="group bg-cream rounded-2xl sm:rounded-3xl p-4 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 text-left border border-brand/20 hover:border-brand/50 hover:shadow-xl hover:shadow-brand/10 hover:-translate-y-0.5 transition"
               >
-                <div className="flex items-center gap-4">
-                  <span className="w-12 h-12 shrink-0 rounded-full bg-[#25D366] text-[#072613] grid place-items-center shadow-sm">
+                <div className="flex items-center gap-3 sm:gap-4">
+                  <span className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-full bg-brand-dark text-cream grid place-items-center shadow-sm">
                     {Icon.whatsapp}
                   </span>
                   <div className="min-w-0">
-                    <span className="block text-[11px] tracking-[0.2em] uppercase text-[#15803d] font-semibold">Instant WhatsApp Support</span>
-                    <span className="block font-medium text-base sm:text-lg text-brand-deep">Message Orneco Directly (+91 72038 55015)</span>
+                    <span className="block text-[10px] sm:text-[11px] tracking-[0.18em] sm:tracking-[0.2em] uppercase text-brand font-semibold">Instant WhatsApp Support</span>
+                    <span className="block font-medium text-sm sm:text-lg text-brand-deep">Message Orneco Directly (+91 72038 55015)</span>
                   </div>
                 </div>
-                <span className="w-full sm:w-auto text-center rounded-full bg-[#25D366] group-hover:bg-[#1ebe5d] text-[#072613] text-xs font-semibold tracking-wide px-6 py-3 transition shrink-0">
+                <span className="w-full sm:w-auto text-center rounded-full bg-brand-dark group-hover:bg-brand-deep text-cream text-xs font-medium tracking-wide px-5 sm:px-6 py-2.5 sm:py-3 transition shrink-0">
                   Start WhatsApp Chat →
                 </span>
               </a>
 
-              <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-              <a href="tel:+917203855015" className="group bg-cream rounded-2xl sm:rounded-3xl p-4 sm:p-6 flex items-center gap-3.5 sm:gap-4 text-left hover:shadow-xl hover:shadow-brand/10 hover:-translate-y-1 transition">
-                <span className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-full bg-brand-dark text-cream grid place-items-center">
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2" /></svg>
+              <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
+              <a href="tel:+917203855015" className="group bg-cream rounded-2xl sm:rounded-3xl p-3.5 sm:p-6 flex items-center gap-3 sm:gap-4 text-left hover:shadow-xl hover:shadow-brand/10 hover:-translate-y-1 transition">
+                <span className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-full bg-brand-dark text-cream grid place-items-center">
+                  <svg className="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2" /></svg>
                 </span>
                 <span className="min-w-0">
-                  <span className="block text-[11px] tracking-[0.2em] uppercase text-brand-deep/50">Customer Care</span>
-                  <span className="block font-medium text-sm sm:text-base group-hover:text-brand-dark transition">+91 72038 55015</span>
+                  <span className="block text-[10px] sm:text-[11px] tracking-[0.18em] sm:tracking-[0.2em] uppercase text-brand-deep/50">Customer Care</span>
+                  <span className="block font-medium text-xs sm:text-base group-hover:text-brand-dark transition">+91 72038 55015</span>
                 </span>
               </a>
 
-              <a href="mailto:care@ornecoindia.com" className="group bg-cream rounded-2xl sm:rounded-3xl p-4 sm:p-6 flex items-center gap-3.5 sm:gap-4 text-left hover:shadow-xl hover:shadow-brand/10 hover:-translate-y-1 transition">
-                <span className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-full bg-brand-dark text-cream grid place-items-center">
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg>
+              <a href="mailto:care@ornecoindia.com" className="group bg-cream rounded-2xl sm:rounded-3xl p-3.5 sm:p-6 flex items-center gap-3 sm:gap-4 text-left hover:shadow-xl hover:shadow-brand/10 hover:-translate-y-1 transition">
+                <span className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-full bg-brand-dark text-cream grid place-items-center">
+                  <svg className="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg>
                 </span>
                 <span className="min-w-0">
-                  <span className="block text-[11px] tracking-[0.2em] uppercase text-brand-deep/50">Corporate Email</span>
-                  <span className="block font-medium text-sm sm:text-base group-hover:text-brand-dark transition truncate">care@ornecoindia.com</span>
+                  <span className="block text-[10px] sm:text-[11px] tracking-[0.18em] sm:tracking-[0.2em] uppercase text-brand-deep/50">Corporate Email</span>
+                  <span className="block font-medium text-xs sm:text-base group-hover:text-brand-dark transition truncate">care@ornecoindia.com</span>
                 </span>
               </a>
 
-              <a href="mailto:ornecoindia@gmail.com" className="group bg-cream rounded-2xl sm:rounded-3xl p-4 sm:p-6 flex items-center gap-3.5 sm:gap-4 text-left hover:shadow-xl hover:shadow-brand/10 hover:-translate-y-1 transition">
-                <span className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-full bg-brand-dark text-cream grid place-items-center">
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+              <a href="mailto:ornecoindia@gmail.com" className="group bg-cream rounded-2xl sm:rounded-3xl p-3.5 sm:p-6 flex items-center gap-3 sm:gap-4 text-left hover:shadow-xl hover:shadow-brand/10 hover:-translate-y-1 transition">
+                <span className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-full bg-brand-dark text-cream grid place-items-center">
+                  <svg className="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
                 </span>
                 <span className="min-w-0">
-                  <span className="block text-[11px] tracking-[0.2em] uppercase text-brand-deep/50">Direct Mail</span>
-                  <span className="block font-medium text-sm sm:text-base group-hover:text-brand-dark transition truncate">ornecoindia@gmail.com</span>
+                  <span className="block text-[10px] sm:text-[11px] tracking-[0.18em] sm:tracking-[0.2em] uppercase text-brand-deep/50">Direct Mail</span>
+                  <span className="block font-medium text-xs sm:text-base group-hover:text-brand-dark transition truncate">ornecoindia@gmail.com</span>
                 </span>
               </a>
 
-              <div className="bg-cream rounded-2xl sm:rounded-3xl p-4 sm:p-6 flex items-center gap-3.5 sm:gap-4 text-left">
-                <span className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-full bg-brand-dark text-cream grid place-items-center">
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" /><circle cx="12" cy="9" r="2.5" /></svg>
+              <div className="bg-cream rounded-2xl sm:rounded-3xl p-3.5 sm:p-6 flex items-center gap-3 sm:gap-4 text-left">
+                <span className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-full bg-brand-dark text-cream grid place-items-center">
+                  <svg className="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" /><circle cx="12" cy="9" r="2.5" /></svg>
                 </span>
                 <span className="min-w-0">
-                  <span className="block text-[11px] tracking-[0.2em] uppercase text-brand-deep/50">Location</span>
-                  <span className="block font-medium text-xs text-brand-deep leading-snug">Heritage Hub, Ahmedabad, Gujarat 380015, Bharat</span>
+                  <span className="block text-[10px] sm:text-[11px] tracking-[0.18em] sm:tracking-[0.2em] uppercase text-brand-deep/50">Location</span>
+                  <span className="block font-medium text-[11px] sm:text-xs text-brand-deep leading-snug">Heritage Hub, Ahmedabad, Gujarat 380015, Bharat</span>
                 </span>
               </div>
             </div>
             </div>
 
             {/* Trust and Safety badges */}
-            <div className="mt-9 sm:mt-12 flex flex-wrap justify-center gap-2.5 sm:gap-3 text-xs text-brand-deep/85 font-medium">
-              <span className="rounded-full bg-cream/85 border border-brand/20 px-3.5 sm:px-4 py-2">✓ 99% Pure Water (Wipes)</span>
-              <span className="rounded-full bg-cream/85 border border-brand/20 px-3.5 sm:px-4 py-2">✓ Alcohol &amp; OBA Free</span>
-              <span className="rounded-full bg-cream/85 border border-brand/20 px-3.5 sm:px-4 py-2">✓ Clinically &amp; Dermatologically Tested</span>
-              <span className="rounded-full bg-cream/85 border border-brand/20 px-3.5 sm:px-4 py-2">✓ 100% Virgin Wood Pulp</span>
+            <div className="mt-6 sm:mt-12 flex flex-wrap justify-center gap-2 sm:gap-3 text-[11px] sm:text-xs text-brand-deep/85 font-medium">
+              <span className="rounded-full bg-cream/85 border border-brand/20 px-3 sm:px-4 py-1.5 sm:py-2">✓ 99% Pure Water Baby Wipes</span>
+              <span className="rounded-full bg-cream/85 border border-brand/20 px-3 sm:px-4 py-1.5 sm:py-2">✓ Alcohol &amp; OBA Free</span>
+              <span className="rounded-full bg-cream/85 border border-brand/20 px-3 sm:px-4 py-1.5 sm:py-2">✓ Clinically &amp; Dermatologically Tested</span>
+              <span className="rounded-full bg-cream/85 border border-brand/20 px-3 sm:px-4 py-1.5 sm:py-2">✓ 100% Virgin Wood Pulp</span>
             </div>
           </div>
         </Reveal>
@@ -992,7 +992,7 @@ function Contact() {
 function Footer({ onOpenPolicy }: { onOpenPolicy: (key: string) => void }) {
   return (
     <footer className="bg-brand-deep text-cream">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-14 flex flex-col md:flex-row gap-8 items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-9 sm:py-14 flex flex-col md:flex-row gap-6 sm:gap-8 items-center justify-between">
         <div className="text-center md:text-left">
           <Wordmark light />
           <p className="text-lavender/80 text-sm mt-3">Pure &amp; Soft Personal Care — Thoughtfully Made.</p>
@@ -1099,7 +1099,7 @@ function WhatsAppWidget() {
           onClick={() => setOpen((v) => !v)}
           aria-expanded={open}
           aria-label="Chat with Orneco on WhatsApp"
-          className="group inline-flex items-center justify-center gap-2.5 h-14 w-14 sm:w-auto sm:px-5 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-[#072613] font-semibold text-sm shadow-xl shadow-[#25D366]/35 hover:-translate-y-0.5 transition"
+          className="group inline-flex items-center justify-center gap-2.5 h-12 w-12 sm:h-14 sm:w-auto sm:px-5 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-[#072613] font-semibold text-sm shadow-xl shadow-[#25D366]/35 hover:-translate-y-0.5 transition"
         >
           {Icon.whatsapp}
           <span className="hidden sm:inline">WhatsApp</span>
