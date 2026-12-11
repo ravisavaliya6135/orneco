@@ -395,7 +395,7 @@ function Products({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => voi
                 <div className="mt-6 flex flex-wrap gap-2 text-xs font-medium text-brand-dark">
                   <span className="rounded-full bg-brand/10 px-3.5 py-1.5">200 Sheets (18 × 19 cm)</span>
                   <span className="rounded-full bg-brand/10 px-3.5 py-1.5">100% Virgin Pulp</span>
-                  <span className="rounded-full bg-brand/10 px-3.5 py-1.5">M.R.P. ₹100/-</span>
+                  <span className="rounded-full bg-brand/10 px-3.5 py-1.5">Chlorine &amp; OBA Free</span>
                 </div>
               </div>
 
@@ -684,7 +684,7 @@ function Details({ activeTab, onSelectTab }: { activeTab: ProductKey; onSelectTa
     ["No. of Sheets", "200 Sheets"],
     ["Sheet Size", "18 × 19 cm"],
     ["Ply & Pulls", "2 Ply • 100 Pulls"],
-    ["M.R.P.", "₹100/- (incl. of all taxes)"],
+    ["Material", "100% Virgin Wood Pulp (OBA Free)"],
   ];
 
   const wipeSpecs = [
@@ -872,7 +872,7 @@ const POLICIES: Record<string, { title: string; content: string[] }> = {
     title: "Terms of Service",
     content: [
       "Welcome to Orneco. By accessing our website or purchasing our products, you agree to these Terms of Service.",
-      "1. Product Information: We strive to ensure all descriptions, sheet counts (200 sheets / 100 pulls for facial tissues; 72 wipes per pack for baby wipes), dimensions (18 × 19 cm), and pricing are accurate.",
+      "1. Product Information: We strive to ensure all descriptions, sheet counts (200 sheets / 100 pulls for facial tissues; 72 wipes per pack for baby wipes), dimensions (18 × 19 cm), and specifications are accurate.",
       "2. Intellectual Property: All trademarks, logos (Orneco™), brand designs, and copy on this site are the exclusive property of Orneco Health Care Pvt. Ltd.",
       "3. Governing Law: These terms are governed by and construed under the laws of India, with jurisdiction in Ahmedabad, Gujarat.",
     ],
