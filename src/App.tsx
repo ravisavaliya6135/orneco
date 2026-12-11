@@ -9,6 +9,30 @@ const LOGO_WORDMARK_PATH =
 
 type ProductKey = "tissues" | "wipes";
 
+const WHATSAPP_NUMBER = "917203855015";
+
+function getWhatsAppUrl(message: string) {
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+}
+
+const WHATSAPP_OPTIONS = [
+  {
+    title: "Baby Wipes (72 Wipes)",
+    subtitle: "99% Pure Water • Retail & Bulk",
+    message: "Hi Orneco, I would like to enquire about Orneco Baby Wipes (72 Wipes).",
+  },
+  {
+    title: "Facial Tissues (100 Pulls)",
+    subtitle: "2-Ply Pure & Soft • Box Enquiry",
+    message: "Hi Orneco, I would like to enquire about Orneco 2-Ply Facial Tissues (100 Pulls).",
+  },
+  {
+    title: "Wholesale & Distribution",
+    subtitle: "Retailers, Salons, Hotels & Bulk",
+    message: "Hi Orneco Team, I am interested in bulk / dealership / distributor orders for Orneco products.",
+  },
+] as const;
+
 function Logo({ className = "w-10 h-10", color = "currentColor" }: { className?: string; color?: string }) {
   return (
     <svg viewBox="0 0 157 110" className={className} fill={color} fillRule="evenodd">
@@ -98,6 +122,11 @@ const Icon = {
   check: (
     <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
       <path d="M5 12l5 5L20 7" />
+    </svg>
+  ),
+  whatsapp: (
+    <svg viewBox="0 0 24 24" className="w-5 h-5" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.34.14 11.91c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.34 11.92-11.91 0-3.18-1.24-6.17-3.47-8.43zm-8.46 18.32h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.88 9.88 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.91 7c0 5.46-4.44 9.89-9.91 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z" />
     </svg>
   ),
 };
@@ -370,14 +399,22 @@ function Products({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => voi
                 </div>
               </div>
 
-              <div className="mt-8 pt-6 border-t border-sand flex items-center justify-between">
-                <span className="text-xs uppercase tracking-[0.2em] text-brand-deep/55">Pure &amp; Soft</span>
+              <div className="mt-8 pt-6 border-t border-sand flex flex-wrap items-center justify-between gap-3">
+                <a
+                  href={getWhatsAppUrl(WHATSAPP_OPTIONS[1].message)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-[#072613] px-5 py-3 text-xs font-semibold tracking-wide transition shadow-sm"
+                >
+                  {Icon.whatsapp}
+                  <span>Chat on WhatsApp</span>
+                </a>
                 <a
                   href="#details"
                   onClick={() => onSelectProduct("tissues")}
-                  className="inline-flex items-center gap-2 rounded-full bg-brand-dark text-cream px-6 py-3 text-xs font-medium tracking-wide hover:bg-brand-deep transition"
+                  className="inline-flex items-center gap-2 rounded-full bg-brand-dark text-cream px-5 py-3 text-xs font-medium tracking-wide hover:bg-brand-deep transition"
                 >
-                  View Specifications <span>→</span>
+                  View Specs <span>→</span>
                 </a>
               </div>
             </article>
@@ -427,14 +464,22 @@ function Products({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => voi
                 </div>
               </div>
 
-              <div className="mt-8 pt-6 border-t border-brand/15 flex items-center justify-between">
-                <span className="text-xs uppercase tracking-[0.2em] text-brand-deep/65 font-medium">Soft • Strong • Safe</span>
+              <div className="mt-8 pt-6 border-t border-brand/15 flex flex-wrap items-center justify-between gap-3">
+                <a
+                  href={getWhatsAppUrl(WHATSAPP_OPTIONS[0].message)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-[#072613] px-5 py-3 text-xs font-semibold tracking-wide transition shadow-sm"
+                >
+                  {Icon.whatsapp}
+                  <span>Chat on WhatsApp</span>
+                </a>
                 <a
                   href="#details"
                   onClick={() => onSelectProduct("wipes")}
-                  className="inline-flex items-center gap-2 rounded-full bg-brand-dark text-cream px-6 py-3 text-xs font-medium tracking-wide hover:bg-brand-deep transition"
+                  className="inline-flex items-center gap-2 rounded-full bg-brand-dark text-cream px-5 py-3 text-xs font-medium tracking-wide hover:bg-brand-deep transition"
                 >
-                  View Specifications <span>→</span>
+                  View Specs <span>→</span>
                 </a>
               </div>
             </article>
@@ -866,7 +911,28 @@ function Contact() {
               Have a question, feedback, or a distribution enquiry? Our customer care team is happy to help.
             </p>
 
-            <div className="mt-9 sm:mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 max-w-6xl mx-auto">
+            <div className="mt-9 sm:mt-12 max-w-6xl mx-auto space-y-4 sm:space-y-5">
+              <a
+                href={getWhatsAppUrl("Hi Orneco Team, I have an enquiry from ornecoindia.com.")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group bg-cream rounded-2xl sm:rounded-3xl p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-left border border-[#25D366]/35 hover:border-[#25D366] hover:shadow-xl hover:shadow-[#25D366]/15 hover:-translate-y-0.5 transition"
+              >
+                <div className="flex items-center gap-4">
+                  <span className="w-12 h-12 shrink-0 rounded-full bg-[#25D366] text-[#072613] grid place-items-center shadow-sm">
+                    {Icon.whatsapp}
+                  </span>
+                  <div className="min-w-0">
+                    <span className="block text-[11px] tracking-[0.2em] uppercase text-[#15803d] font-semibold">Instant WhatsApp Support</span>
+                    <span className="block font-medium text-base sm:text-lg text-brand-deep">Message Orneco Directly (+91 72038 55015)</span>
+                  </div>
+                </div>
+                <span className="w-full sm:w-auto text-center rounded-full bg-[#25D366] group-hover:bg-[#1ebe5d] text-[#072613] text-xs font-semibold tracking-wide px-6 py-3 transition shrink-0">
+                  Start WhatsApp Chat →
+                </span>
+              </a>
+
+              <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
               <a href="tel:+917203855015" className="group bg-cream rounded-2xl sm:rounded-3xl p-4 sm:p-6 flex items-center gap-3.5 sm:gap-4 text-left hover:shadow-xl hover:shadow-brand/10 hover:-translate-y-1 transition">
                 <span className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-full bg-brand-dark text-cream grid place-items-center">
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2" /></svg>
@@ -906,6 +972,7 @@ function Contact() {
                   <span className="block font-medium text-xs text-brand-deep leading-snug">Heritage Hub, Ahmedabad, Gujarat 380015, Bharat</span>
                 </span>
               </div>
+            </div>
             </div>
 
             {/* Trust and Safety badges */}
@@ -954,6 +1021,94 @@ function Footer({ onOpenPolicy }: { onOpenPolicy: (key: string) => void }) {
   );
 }
 
+/* ---------- Floating WhatsApp Widget ---------- */
+function WhatsAppWidget() {
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
+
+  return (
+    <>
+      {open && (
+        <div
+          className="fixed inset-0 z-30 bg-black/15"
+          onClick={() => setOpen(false)}
+          aria-hidden="true"
+        />
+      )}
+      <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 flex flex-col items-end gap-3">
+        {open && (
+          <div
+            className="w-[calc(100vw-2rem)] max-w-xs rounded-3xl bg-cream text-brand-deep shadow-2xl border border-sand overflow-hidden"
+            role="dialog"
+            aria-label="WhatsApp Chat Options"
+          >
+            <div className="bg-[#128c7e] text-white px-5 py-4 flex items-center justify-between gap-3">
+              <div className="flex items-center gap-3">
+                <span className="w-9 h-9 rounded-full bg-[#25D366] text-[#072613] grid place-items-center shrink-0">
+                  {Icon.whatsapp}
+                </span>
+                <div>
+                  <div className="font-semibold text-sm leading-tight">Orneco on WhatsApp</div>
+                  <div className="text-[11px] text-white/80 mt-0.5">Choose a topic to start chatting</div>
+                </div>
+              </div>
+              <button
+                onClick={() => setOpen(false)}
+                className="w-7 h-7 rounded-full hover:bg-white/15 grid place-items-center text-xs transition"
+                aria-label="Close WhatsApp Menu"
+              >
+                ✕
+              </button>
+            </div>
+
+            <div className="p-3 space-y-2">
+              {WHATSAPP_OPTIONS.map((opt) => (
+                <a
+                  key={opt.title}
+                  href={getWhatsAppUrl(opt.message)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setOpen(false)}
+                  className="group flex items-center justify-between gap-3 rounded-2xl border border-sand bg-white/80 hover:border-[#25D366] hover:bg-white p-3.5 transition"
+                >
+                  <div className="min-w-0">
+                    <div className="font-medium text-sm text-brand-deep group-hover:text-[#15803d] transition truncate">
+                      {opt.title}
+                    </div>
+                    <div className="text-[11px] text-brand-deep/60 truncate">{opt.subtitle}</div>
+                  </div>
+                  <span className="w-8 h-8 rounded-full bg-[#25D366]/15 text-[#15803d] group-hover:bg-[#25D366] group-hover:text-[#072613] grid place-items-center shrink-0 text-xs font-bold transition">
+                    →
+                  </span>
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
+
+        <button
+          type="button"
+          onClick={() => setOpen((v) => !v)}
+          aria-expanded={open}
+          aria-label="Chat with Orneco on WhatsApp"
+          className="group inline-flex items-center justify-center gap-2.5 h-14 w-14 sm:w-auto sm:px-5 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-[#072613] font-semibold text-sm shadow-xl shadow-[#25D366]/35 hover:-translate-y-0.5 transition"
+        >
+          {Icon.whatsapp}
+          <span className="hidden sm:inline">WhatsApp</span>
+        </button>
+      </div>
+    </>
+  );
+}
+
 export default function App() {
   useReveal();
   const [activePolicy, setActivePolicy] = useState<string | null>(null);
@@ -983,6 +1138,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer onOpenPolicy={(k) => setActivePolicy(k)} />
+      <WhatsAppWidget />
 
       {activePolicy && POLICIES[activePolicy] && (
         <div
