@@ -37,12 +37,12 @@ const FACIAL_TISSUE_MARKETPLACES = [
   {
     id: "amazon",
     label: "Amazon",
-    url: "https://www.amazon.in/stores/ClickHere/page/17372434-30A3-403E-B833-B95620277C43?lp_asin=B0HP5Y5L4F&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+    url: "https://www.amazon.in/ORNECO-Ply-Facial-Tissue-Box/dp/B0HP5Y5L4F",
   },
   {
     id: "flipkart",
     label: "Flipkart",
-    url: "https://www.flipkart.com/beauty-and-grooming/makeup/makeup-accessory/facial-wipe/orneco~brand/pr?sid=g9b,ffi,ssf,vpf&marketplace=FLIPKART",
+    url: "https://www.flipkart.com/orneco-2-ply-soft-facial-tissue-box/p/itmbb9eb419a91b4?pid=FLTHSPWG6GCG5J7H&marketplace=FLIPKART&lid=LSTFLTHSPWG6GCG5J7H3U0QNP&fm=organic&pageUID=1797527330064",
   },
 ] as const;
 
@@ -294,7 +294,7 @@ function Hero({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => void })
                 onClick={() => onSelectProduct("wipes")}
                 className="rounded-full border border-brand/35 bg-sand/60 text-brand-deep px-5 sm:px-8 py-2.5 sm:py-4 text-xs sm:text-sm font-medium tracking-wide hover:bg-sand transition"
               >
-                New: Baby Wipes
+                Baby Wipes
               </a>
             </div>
           </Reveal>
@@ -355,7 +355,6 @@ function Hero({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => void })
                 </picture>
               </div>
               <div className="min-w-0">
-                <div className="inline-block rounded-full bg-brand-dark text-cream text-[7px] sm:text-[9px] tracking-[0.16em] sm:tracking-[0.2em] uppercase px-1.5 sm:px-2.5 py-0.5 mb-0.5 sm:mb-1">New Launch</div>
                 <div className="font-serif text-xs sm:text-lg text-brand-deep leading-tight">Baby Wipes</div>
                 <div className="text-[10px] sm:text-xs text-brand font-medium truncate">72 Wipes • 99% Pure Water</div>
               </div>
@@ -497,7 +496,7 @@ function Products({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => voi
                   </picture>
                   <div className="absolute top-3 left-3 sm:top-4 sm:left-4 flex flex-wrap gap-1.5 sm:gap-2">
                     <span className="rounded-full bg-brand-dark text-cream px-3 sm:px-4 py-1 sm:py-1.5 text-[10px] sm:text-xs font-medium tracking-[0.15em] sm:tracking-[0.18em] uppercase shadow">
-                      02 · New Launch
+                      02 · Baby Care
                     </span>
                     <span className="rounded-full bg-sand text-brand-deep px-3 sm:px-3.5 py-1 sm:py-1.5 text-[10px] sm:text-xs font-semibold shadow">
                       Clinically Tested
@@ -870,7 +869,7 @@ function FAQ() {
     },
     {
       q: "Where are Orneco products manufactured, and can I place bulk or distribution orders?",
-      a: "Orneco is proudly Made in Bharat by Orneco Health Care Pvt. Ltd. in Ahmedabad, Gujarat. For distributor inquiries, baby care retail stockists, corporate gifting, or bulk orders, please email care@ornecoindia.com or call +91 72038 55015.",
+      a: "Orneco is proudly Made in Bharat by Orneco Health Care Pvt. Ltd. in Rajkot, Gujarat. For distributor inquiries, baby care retail stockists, corporate gifting, or bulk orders, please email care@ornecoindia.com or call +91 72038 55015.",
     },
   ];
 
@@ -940,7 +939,7 @@ const POLICIES: Record<string, { title: string; content: string[] }> = {
       "Welcome to Orneco. By accessing our website or purchasing our products, you agree to these Terms of Service.",
       "1. Product Information: We strive to ensure all descriptions, sheet counts (200 sheets / 100 pulls for facial tissues; 72 wipes per pack for baby wipes), dimensions (18 × 19 cm), and specifications are accurate.",
       "2. Intellectual Property: All trademarks, logos (Orneco™), brand designs, and copy on this site are the exclusive property of Orneco Health Care Pvt. Ltd.",
-      "3. Governing Law: These terms are governed by and construed under the laws of India, with jurisdiction in Ahmedabad, Gujarat.",
+      "3. Governing Law: These terms are governed by and construed under the laws of India, with jurisdiction in Rajkot, Gujarat.",
     ],
   },
   shipping: {
@@ -1035,7 +1034,7 @@ function Contact() {
                 </span>
                 <span className="min-w-0">
                   <span className="block text-[10px] sm:text-[11px] tracking-[0.18em] sm:tracking-[0.2em] uppercase text-brand-deep/50">Location</span>
-                  <span className="block font-medium text-[11px] sm:text-xs text-brand-deep leading-snug">Heritage Hub, Ahmedabad, Gujarat 380015, Bharat</span>
+                  <span className="block font-medium text-[11px] sm:text-xs text-brand-deep leading-relaxed">601, Shreeji Empire, Near Matuki Restaurant, 80 Feet Road, Mavdi, Rajkot, Gujarat 360004</span>
                 </span>
               </div>
             </div>
@@ -1062,7 +1061,7 @@ function Footer({ onOpenPolicy }: { onOpenPolicy: (key: string) => void }) {
         <div className="text-center md:text-left">
           <Wordmark light />
           <p className="text-lavender/80 text-sm mt-3">Pure &amp; Soft Personal Care — Thoughtfully Made.</p>
-          <p className="text-cream/45 text-xs mt-1">Orneco Health Care Pvt. Ltd. • Ahmedabad, Gujarat, Bharat</p>
+          <p className="text-cream/45 text-xs mt-1 max-w-md mx-auto md:mx-0 leading-relaxed">Orneco Health Care Pvt. Ltd. • 601, Shreeji Empire, Near Matuki Restaurant, 80 Feet Road, Mavdi, Rajkot, Gujarat 360004</p>
         </div>
         <div className="flex flex-wrap justify-center gap-2.5 sm:gap-3 text-xs">
           {["Soft • Strong • Safe", "Made in Bharat", "Clinically Tested"].map((b) => (
