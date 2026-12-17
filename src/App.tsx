@@ -33,6 +33,19 @@ const WHATSAPP_OPTIONS = [
   },
 ] as const;
 
+const FACIAL_TISSUE_MARKETPLACES = [
+  {
+    id: "amazon",
+    label: "Amazon",
+    url: "https://www.amazon.in/stores/ClickHere/page/17372434-30A3-403E-B833-B95620277C43?lp_asin=B0HP5Y5L4F&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+  },
+  {
+    id: "flipkart",
+    label: "Flipkart",
+    url: "https://www.flipkart.com/beauty-and-grooming/makeup/makeup-accessory/facial-wipe/orneco~brand/pr?sid=g9b,ffi,ssf,vpf&marketplace=FLIPKART",
+  },
+] as const;
+
 function Logo({ className = "w-10 h-10", color = "currentColor" }: { className?: string; color?: string }) {
   return (
     <svg viewBox="0 0 157 110" className={className} fill={color} fillRule="evenodd">
@@ -129,7 +142,43 @@ const Icon = {
       <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.34.14 11.91c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.34 11.92-11.91 0-3.18-1.24-6.17-3.47-8.43zm-8.46 18.32h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.88 9.88 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.91 7c0 5.46-4.44 9.89-9.91 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z" />
     </svg>
   ),
+  amazon: (
+    <svg viewBox="0 0 24 24" className="w-4 h-4" fill="none" aria-hidden="true">
+      <text x="12" y="13.5" textAnchor="middle" fill="#111111" fontSize="13" fontWeight="700" fontFamily="Arial, sans-serif">a</text>
+      <path d="M5.5 16.8c3.8 2.4 9.2 2.4 13-.2" stroke="#FF9900" strokeWidth="2.1" strokeLinecap="round" />
+      <path d="M16.8 15.2l2.1 1.2-.8 2.1" stroke="#FF9900" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  ),
+  flipkart: (
+    <svg viewBox="0 0 24 24" className="w-4 h-4" fill="none" aria-hidden="true">
+      <rect x="4" y="6" width="16" height="15" rx="3" fill="#2874F0" />
+      <path d="M9 6V5a3 3 0 0 1 6 0v1" stroke="#FFE500" strokeWidth="1.8" strokeLinecap="round" />
+      <text x="12" y="16.5" textAnchor="middle" fill="#FFE500" fontSize="10.5" fontWeight="800" fontStyle="italic" fontFamily="Arial, sans-serif">f</text>
+    </svg>
+  ),
 };
+
+function FacialTissueBuyButtons() {
+  return (
+    <div className="flex flex-wrap items-center gap-2 sm:gap-2.5">
+      {FACIAL_TISSUE_MARKETPLACES.map((m) => (
+        <a
+          key={m.id}
+          href={m.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group/buy inline-flex items-center gap-2 rounded-full bg-brand-dark hover:bg-brand-deep text-cream pl-2 pr-3.5 sm:pr-4 py-1.5 sm:py-2 text-xs font-medium tracking-wide transition shadow-sm"
+        >
+          <span className="inline-flex items-center gap-1 rounded-full bg-cream px-2 py-0.5 text-[10px] font-bold tracking-normal text-brand-deep">
+            {m.id === "amazon" ? Icon.amazon : Icon.flipkart}
+            <span>{m.label}</span>
+          </span>
+          <span>Buy Now</span>
+        </a>
+      ))}
+    </div>
+  );
+}
 
 /* ---------- Nav ---------- */
 function Nav() {
@@ -399,23 +448,32 @@ function Products({ onSelectProduct }: { onSelectProduct: (p: ProductKey) => voi
                 </div>
               </div>
 
-              <div className="mt-5 pt-4 sm:mt-8 sm:pt-6 border-t border-sand flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">
-                <a
-                  href={getWhatsAppUrl(WHATSAPP_OPTIONS[1].message)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-brand-dark hover:bg-brand-deep text-cream px-4 sm:px-5 py-2.5 sm:py-3 text-xs font-medium tracking-wide transition shadow-sm"
-                >
-                  {Icon.whatsapp}
-                  <span>Chat on WhatsApp</span>
-                </a>
-                <a
-                  href="#details"
-                  onClick={() => onSelectProduct("tissues")}
-                  className="inline-flex items-center gap-2 rounded-full border border-brand/35 bg-sand/60 hover:bg-sand text-brand-deep px-4 sm:px-5 py-2.5 sm:py-3 text-xs font-medium tracking-wide transition"
-                >
-                  View Specs <span>→</span>
-                </a>
+              <div className="mt-5 pt-4 sm:mt-7 sm:pt-5 border-t border-sand space-y-3">
+                <div>
+                  <p className="text-[10px] sm:text-[11px] tracking-[0.2em] uppercase text-brand-deep/55 font-medium mb-2">
+                    Buy Now Online
+                  </p>
+                  <FacialTissueBuyButtons />
+                </div>
+
+                <div className="pt-3 border-t border-sand/70 flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">
+                  <a
+                    href={getWhatsAppUrl(WHATSAPP_OPTIONS[1].message)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-brand/15 hover:bg-brand hover:text-cream text-brand-dark px-4 sm:px-5 py-2 sm:py-2.5 text-xs font-medium tracking-wide transition"
+                  >
+                    {Icon.whatsapp}
+                    <span>Chat on WhatsApp</span>
+                  </a>
+                  <a
+                    href="#details"
+                    onClick={() => onSelectProduct("tissues")}
+                    className="inline-flex items-center gap-2 rounded-full border border-brand/35 bg-sand/60 hover:bg-sand text-brand-deep px-4 sm:px-5 py-2 sm:py-2.5 text-xs font-medium tracking-wide transition"
+                  >
+                    View Specs <span>→</span>
+                  </a>
+                </div>
               </div>
             </article>
           </Reveal>
@@ -774,6 +832,14 @@ function Details({ activeTab, onSelectTab }: { activeTab: ProductKey; onSelectTa
                   </div>
                 ))}
               </dl>
+              {!isWipes && (
+                <div className="mt-6 sm:mt-8">
+                  <p className="text-[10px] sm:text-[11px] tracking-[0.2em] uppercase text-brand-deep/55 font-medium mb-2.5">
+                    Buy Facial Tissues Online
+                  </p>
+                  <FacialTissueBuyButtons />
+                </div>
+              )}
             </Reveal>
           </div>
         </div>
